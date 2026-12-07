@@ -2,11 +2,11 @@
   "pstack": {
     "repository": "https://github.com/cursor/plugins",
     "path": "pstack/skills",
-    "commit": "b9ddc83c32972210b8a94d389130713e8eed346e"
+    "commit": "dc596cc050ee187d0a3d67360e764e4c8238f543"
   },
   "matt-pocock-skills": {
     "repository": "https://github.com/mattpocock/skills",
     "path": "skills",
-    "commit": "6654f6b60cd9d5be8b54c6fafe44346dabeb3b76"
+    "commit": "3744ea927a04433bce380acf70dcb4e7aa18c217"
   }
 }
